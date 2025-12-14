@@ -1,0 +1,31 @@
+.form { margin-top: 12px; }
+
+.row { display: grid; gap: 6px; margin-top: 12px; }
+
+.label { font-size: 13px; color: var(--muted); font-weight: 700; }
+.req { color: var(--danger); font-weight: 900; }
+
+.input, .select {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  outline: none;
+  background: #fff;
+  font-size: 14px;
+}
+
+.checkGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.checkItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px;
+  background: #fff;
+}
